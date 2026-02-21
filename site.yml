@@ -1,6 +1,6 @@
 ---
-- host: my_servers
-  beccome: true
+- hosts: my_servers
+  become: true
   tasks:
     - name: Print OS info
       ansible.builtin.package:
